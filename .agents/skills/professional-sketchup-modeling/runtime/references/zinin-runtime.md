@@ -1,6 +1,6 @@
 # zinin SketchUp 共用运行约定
 
-本库的本机接口测试使用 zinin/sketchup-mcp2 0.4.0。按 [0.5.0 发布说明](https://github.com/zinin/sketchup-mcp2/releases/tag/v0.5.0) 配置时，扩展与 Python 端均使用 0.5.0，避免和 0.4.x 混用。让启动 Codex 的进程通过本机环境变量提供 `SKETCHUP_MCP_TOKEN`，不要显示或记录实际值。更新环境变量后重启终端和 Codex。
+已在 Windows 上用 Codex CLI 0.180.0 和 SketchUp 2026 实测双端 0.5.0，覆盖认证、建模、保存和重启读回。按 [0.5.0 发布说明](https://github.com/zinin/sketchup-mcp2/releases/tag/v0.5.0) 配置扩展与 Python 端，避免和 0.4.x 混用。通过环境变量 `SKETCHUP_MCP_TOKEN` 向 MCP 进程提供本机认证信息，不显示或记录实际值。更改认证配置后重启相关进程。
 
 先看实时工具定义，工具名示例省略客户端前缀。共享技能中不写机器专用安装路径。
 
