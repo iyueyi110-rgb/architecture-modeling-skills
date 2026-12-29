@@ -1,0 +1,1 @@
+"""Standalone architectural vector engine."""

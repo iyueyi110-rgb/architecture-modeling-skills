@@ -1,0 +1,6 @@
+interface:
+  display_name: "平面图转矢量与 CAD"
+  short_description: "按墙基线和分类墙厚重建门窗家具，输出分层 DXF 与可打印矢量图"
+  default_prompt: "使用 $floorplan-to-vector 将这张平面图重建为可编辑矢量图，检查墙体与门窗连接，并输出分层 DXF、SVG 和适用的打印图。"
+policy:
+  allow_implicit_invocation: true

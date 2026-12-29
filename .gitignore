@@ -1,0 +1,35 @@
+# Local project notes and machine settings stay with their owner.
+/notes/
+/.agents/skills/professional-sketchup-modeling/references/candidates.md
+/.codex/
+.env
+.env.*
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# The two Ruby examples below are used by the construction guide.
+/.agents/skills/professional-sketchup-modeling/references/legacy/*
+!/.agents/skills/professional-sketchup-modeling/references/legacy/examples/
+/.agents/skills/professional-sketchup-modeling/references/legacy/examples/*
+!/.agents/skills/professional-sketchup-modeling/references/legacy/examples/ruby/
+/.agents/skills/professional-sketchup-modeling/references/legacy/examples/ruby/*
+!/.agents/skills/professional-sketchup-modeling/references/legacy/examples/ruby/ancient-construction-patterns.rb
+!/.agents/skills/professional-sketchup-modeling/references/legacy/examples/ruby/polygon-eave-shell.rb
+/.agents/skills/floorplan-to-vector/.github/
+
+# Do not include a working drawing, model, backup or exported sheet by accident.
+*.dwg
+*.dwl
+*.dwl2
+*.dxf
+*.skp
+*.skb
+*.bak
+*.pdf
+*.log
+/output/
+/outputs/

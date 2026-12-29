@@ -1,0 +1,14 @@
+{
+  "engine": "baseline-width-opening-v2",
+  "built": "2026-10-15",
+  "origin": "BPS geometry/export/local-evidence modules and offline semantic-mask extractor",
+  "files": {
+    "__init__.py": "c9a323fb59e2c5d40551e15ae27a2c7a6a803eda7529d395613648afc96df89f",
+    "colors.json": "8b4554500c86a6fcfc99786ce2fdb2e5df7a46001df3ece3b89caa044ab543d3",
+    "exporters.py": "450ecfb12fae2493a672596e2a96ed7454bf8371604c4a281c4022c23efdc5b9",
+    "geometry.py": "662d7e26b58f6f9b80411084a8b9ce2f22cadde8e5a37cfcc49c8860dce38ebe",
+    "mask_extraction.py": "26c64e7d4ee7a1ec475a689e5149371d5fdd942a483e471d78465163ddae14c9",
+    "scaling.py": "0c77999481fc5b2d706d1aa4ea77616d8d01fc639191e9e3bd904b6820a87062",
+    "source_evidence.py": "56892ab43f90fff5e116e667c7aa67f24b548e4671048b20d7c93435fffa503a"
+  }
+}

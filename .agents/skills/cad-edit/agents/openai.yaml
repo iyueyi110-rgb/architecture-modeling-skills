@@ -1,0 +1,6 @@
+interface:
+  display_name: "AutoCAD 图纸核对与编辑"
+  short_description: "核查已有 DWG 的图层、尺寸与布局，按授权修改实体和出图"
+  default_prompt: "使用 $cad-edit 核对这份 DWG 的单位、布局和外部参照，列出问题及位置，保持原图不变。"
+policy:
+  allow_implicit_invocation: true

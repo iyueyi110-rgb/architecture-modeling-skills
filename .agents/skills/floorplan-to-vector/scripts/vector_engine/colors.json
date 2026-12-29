@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "colors": {
+    "background": {
+      "name": "background_and_removed_annotations",
+      "hex": "#FFFFFF",
+      "rgb": [255, 255, 255],
+      "role": "White background; also used to erase text, furniture, dimensions, hatches, shadows, and irrelevant marks."
+    },
+    "wall": {
+      "name": "walls_and_structural_columns",
+      "hex": "#7A4A24",
+      "rgb": [122, 74, 36],
+      "role": "Solid filled wall and structural column footprint. Preserve wall thickness."
+    },
+    "window": {
+      "name": "windows_and_glazing",
+      "hex": "#006DFF",
+      "rgb": [0, 109, 255],
+      "role": "Window, glazed door, curtain-wall, or glazing segment footprint."
+    },
+    "door": {
+      "name": "doors_and_openings",
+      "hex": "#FFD400",
+      "rgb": [255, 212, 0],
+      "role": "Door leaf or wall opening footprint. Swing arcs may identify a door in the source, but should be removed from the output mask."
+    }
+  },
+  "mask_tolerance_rgb_distance": 48,
+  "notes": [
+    "Ask the image model for exact flat colors, but split masks with a tolerance because generated pixels may be anti-aliased.",
+    "Use PNG output. Avoid JPEG because compression damages exact color masks."
+  ]
+}

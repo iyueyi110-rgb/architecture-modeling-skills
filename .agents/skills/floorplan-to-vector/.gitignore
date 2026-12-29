@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+build/
+dist/
+wheelhouse/
+outputs/
+output/
+.local/
+*.egg-info/
+.env
+.env.*
+third_party_sources/*
+!third_party_sources/SOURCES.json
+!third_party_sources/README.md
+

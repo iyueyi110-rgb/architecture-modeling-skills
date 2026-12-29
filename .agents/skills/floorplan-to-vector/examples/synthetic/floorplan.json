@@ -1,0 +1,139 @@
+{
+  "image_size_px": [
+    800,
+    600
+  ],
+  "walls": [
+    {
+      "id": "north",
+      "start_px": [
+        80,
+        80
+      ],
+      "end_px": [
+        720,
+        80
+      ],
+      "thickness_px": 11.6,
+      "wall_class": "perimeter"
+    },
+    {
+      "id": "east",
+      "start_px": [
+        720,
+        80
+      ],
+      "end_px": [
+        720,
+        520
+      ],
+      "thickness_px": 12.2,
+      "wall_class": "perimeter"
+    },
+    {
+      "id": "south",
+      "start_px": [
+        720,
+        520
+      ],
+      "end_px": [
+        80,
+        520
+      ],
+      "thickness_px": 12.0,
+      "wall_class": "perimeter"
+    },
+    {
+      "id": "west",
+      "start_px": [
+        80,
+        520
+      ],
+      "end_px": [
+        80,
+        80
+      ],
+      "thickness_px": 11.8,
+      "wall_class": "perimeter"
+    },
+    {
+      "id": "partition",
+      "start_px": [
+        400,
+        80
+      ],
+      "end_px": [
+        400,
+        520
+      ],
+      "thickness_px": 8.2,
+      "wall_class": "partition"
+    }
+  ],
+  "doors": [
+    {
+      "id": "entry",
+      "wall_id": "south",
+      "center_px": [
+        220,
+        520
+      ],
+      "width_px": 60
+    },
+    {
+      "id": "interior",
+      "wall_id": "partition",
+      "center_px": [
+        400,
+        310
+      ],
+      "width_px": 60
+    }
+  ],
+  "windows": [
+    {
+      "id": "north_left",
+      "wall_id": "north",
+      "center_px": [
+        225,
+        80
+      ],
+      "width_px": 110
+    },
+    {
+      "id": "north_right",
+      "wall_id": "north",
+      "center_px": [
+        575,
+        80
+      ],
+      "width_px": 110
+    },
+    {
+      "id": "east_window",
+      "wall_id": "east",
+      "center_px": [
+        720,
+        250
+      ],
+      "width_px": 80
+    }
+  ],
+  "wall_classes": {
+    "perimeter": {
+      "thickness_px": 12,
+      "evidence": "Known width of this generated toy drawing",
+      "estimated": false
+    },
+    "partition": {
+      "thickness_px": 8,
+      "evidence": "Known width of this generated toy drawing",
+      "estimated": false
+    }
+  },
+  "metadata": {
+    "synthetic": true,
+    "license": "MIT",
+    "description": "Invented two-room example; no actual building or client drawing."
+  }
+}

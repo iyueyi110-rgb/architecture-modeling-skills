@@ -1,0 +1,365 @@
+{
+  "sources": [
+    {
+      "file": "aom-3.12.1.tar.gz",
+      "url": "https://aomedia.googlesource.com/aom/+archive/refs/tags/v3.12.1.tar.gz",
+      "component": "libaom",
+      "version": "3.12.1",
+      "evidence": "opencv_3rdparty ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/download_src.sh selects v3.12.1.",
+      "license": "BSD-2-Clause and patent licenses; retain upstream LICENSE/PATENTS",
+      "sha256": "32b4d7e15f49fabb7b03a769b1a9200c64312d3ac6f67815d654c081351856e9",
+      "bytes": 5559564,
+      "license_files": [
+        "LICENSE",
+        "PATENTS",
+        "third_party/SVT-AV1/LICENSE.md",
+        "third_party/SVT-AV1/PATENTS.md",
+        "third_party/fastfeat/LICENSE",
+        "third_party/googletest/src/LICENSE",
+        "third_party/libwebm/LICENSE.TXT",
+        "third_party/libwebm/PATENTS.TXT",
+        "third_party/libyuv/LICENSE",
+        "third_party/vector/LICENSE",
+        "third_party/x86inc/LICENSE"
+      ]
+    },
+    {
+      "file": "certifi-2025.4.26.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/e8/9e/c05b3920a3b7d20d3d3310465f50348e5b3694f4f88c6daf736eef3024c4/certifi-2025.4.26.tar.gz",
+      "component": "certifi",
+      "version": "2025.4.26",
+      "evidence": "Same version as included wheel; hash provided by official PyPI JSON API.",
+      "license": "MPL-2.0; retain LICENSE and Mozilla certificate source notices",
+      "sha256": "0a816057ea3cdefcef70270d2c515e4506bbc954f417fa5ade2021213bb8f0c6",
+      "bytes": 160705,
+      "license_files": [
+        "certifi-2025.4.26/LICENSE"
+      ]
+    },
+    {
+      "file": "evidence/opencv-4.12.0-ffmpeg.cmake",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/3rdparty/ffmpeg/ffmpeg.cmake",
+      "component": "FFmpeg binary mapping",
+      "version": "OpenCV 4.12.0",
+      "evidence": "Authoritative DLL MD5 and opencv_3rdparty commit selector.",
+      "license": "Apache-2.0 / upstream OpenCV LICENSE",
+      "sha256": "1ddde6cab5aa9a6eccbb863bbdda182e4134cc601f94f8df2b47b9dfb9688b07",
+      "bytes": 1724
+    },
+    {
+      "file": "ffmpeg-4.4.6.tar.xz",
+      "url": "https://ffmpeg.org/releases/ffmpeg-4.4.6.tar.xz",
+      "component": "FFmpeg",
+      "version": "4.4.6",
+      "evidence": "OpenCV 4.12.0 ffmpeg.cmake selects ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e; DLL MD5 e5c6936240201064b15bcecf1816e8f4 matches wheel. download_src.sh selects n4.4.6.",
+      "license": "LGPL-2.1-or-later for shipped binary configuration; FFmpeg source retains all upstream optional GPL files and LICENSE.md",
+      "sha256": "2290461f467c08ab801731ed412d8e724a5511d6c33173654bd9c1d2e25d0617",
+      "bytes": 9575932,
+      "license_files": [
+        "ffmpeg-4.4.6/COPYING.LGPLv2.1",
+        "ffmpeg-4.4.6/COPYING.GPLv2",
+        "ffmpeg-4.4.6/COPYING.LGPLv3",
+        "ffmpeg-4.4.6/COPYING.GPLv3",
+        "ffmpeg-4.4.6/LICENSE.md"
+      ]
+    },
+    {
+      "file": "geos-3.13.1.tar.bz2",
+      "url": "https://download.osgeo.org/geos/geos-3.13.1.tar.bz2",
+      "component": "GEOS",
+      "version": "3.13.1",
+      "evidence": "Bundled Shapely 2.1.2 Windows DLL strings: 3.13.1 and 3.13.1-CAPI-1.19.2. LICENSE_GEOS identifies LGPLv2.1 and libgeos.org. Shapely tag 2.1.2 .github/workflows/release.yml line 22 pins GEOS_VERSION=3.13.1; ci/install_geos.cmd downloads that exact OSGeo tarball and builds it using CMake. Both build recipe files are retained in shapely-2.1.2-source.tar.gz.",
+      "license": "LGPL-2.1; retain archive COPYING and component notices",
+      "sha256": "df2c50503295f325e7c8d7b783aca8ba4773919cde984193850cf9e361dfd28c",
+      "bytes": 6839955,
+      "license_files": [
+        "geos-3.13.1/tools/astyle/LICENSE.md",
+        "geos-3.13.1/src/deps/ryu/LICENSE",
+        "geos-3.13.1/src/deps/ryu/LICENSE-Boost",
+        "geos-3.13.1/src/deps/ryu/LICENSE-Apache2",
+        "geos-3.13.1/COPYING"
+      ]
+    },
+    {
+      "file": "libvpx-1.15.2.tar.gz",
+      "url": "https://chromium.googlesource.com/webm/libvpx/+archive/refs/tags/v1.15.2.tar.gz",
+      "component": "libvpx",
+      "version": "1.15.2",
+      "evidence": "opencv_3rdparty ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/download_src.sh selects v1.15.2.",
+      "license": "BSD-3-Clause and PATENTS; retain upstream LICENSE and PATENTS",
+      "sha256": "9e183504749dd4ff6d2af3763efb99dd7246bff57c95dc16be67c5d09ee36bef",
+      "bytes": 5681392,
+      "license_files": [
+        "LICENSE",
+        "PATENTS",
+        "third_party/googletest/src/LICENSE",
+        "third_party/libwebm/LICENSE.TXT",
+        "third_party/libwebm/PATENTS.TXT",
+        "third_party/libyuv/LICENSE",
+        "third_party/x86inc/LICENSE"
+      ]
+    },
+    {
+      "file": "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19.tar.gz",
+      "url": "https://codeload.github.com/opencv/opencv/tar.gz/e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19",
+      "component": "OpenCV FFmpeg wrapper",
+      "version": "e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19",
+      "evidence": "opencv_3rdparty ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e git submodule opencv SHA; build_videoio_plugin.sh uses this tree.",
+      "license": "Apache-2.0; retain LICENSE and all third-party notices",
+      "sha256": "be2693804f282839354fdd1273168d0a53f23dac719036f151cb901174b53c54",
+      "bytes": 95278535,
+      "license_files": [
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/cpufeatures/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/ffmpeg/license.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/flatbuffers/LICENSE.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/include/opencl/LICENSE.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/libjasper/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/libjpeg-turbo/LICENSE.md",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/libpng/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/libspng/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/libwebp/COPYING",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/openexr/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/openjpeg/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/protobuf/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/quirc/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/zlib-ng/LICENSE.md",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/3rdparty/zlib/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/data/haarcascades/haarcascade_license_plate_rus_16stages.xml",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/doc/LICENSE_BSD.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/doc/LICENSE_CHANGE_NOTICE.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/modules/core/3rdparty/SoftFloat/COPYING.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/modules/features2d/3rdparty/mscr/chi_table_LICENSE.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/modules/gapi/src/3rdparty/vasot/LICENSE.txt",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/modules/highgui/src/files_Qt/Material/LICENSE",
+        "opencv-e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19/samples/data/licenseplate_motion.jpg"
+      ]
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/.gitmodules",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/.gitmodules",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "a36a7be41bc504568605015875c28e486ca79c90295321935fa9440c53ecd9bc",
+      "bytes": 74
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/build_update.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/build_update.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "394ad2f5d4ebd5380b734f203b4834f956380bf9bd197fc44aac23d57b0547f2",
+      "bytes": 2780
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/archive_src.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/archive_src.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "20c5a48f3447d1a8de5449fdff1f05dda6a6118f3022faa6ad14b4456790cfb6",
+      "bytes": 1169
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/build_via_docker.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/build_via_docker.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "7388eb377253ad2ee3151533c6232bae19c21be724b1e7c948abce3463f0e89a",
+      "bytes": 642
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/build_videoio_plugin.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/build_videoio_plugin.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "bf43155fa73dbf63615c9e01c3cd925611daf428b128b6e8f9260740f6a1e2b7",
+      "bytes": 3748
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/docker/Dockerfile",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/docker/Dockerfile",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "3bd9dfbab22a85a4a7f81073f28ffc0e47b1dd6beb7b7079eafad09ad647f125",
+      "bytes": 725
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/docker/entry.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/docker/entry.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "87dd5b2a9bd7bbd36fbdf4d2416cefd9ed262c92b56095274e603b261d2e3200",
+      "bytes": 207
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/download_src.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/download_src.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "fb3a3c1d78054cd451894eeacd874720ff9da997f0a8e4fc77015f4588c129b8",
+      "bytes": 976
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/dump_versions.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/dump_versions.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "8136820a53e0322caa36363dcdfba4268252c8258058fa78555d576422514ed1",
+      "bytes": 138
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/ffmpeg_version.cmake",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/ffmpeg_version.cmake",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "94d8bef0d4441f4dc4198f55278ae42cda5da762c9991daf83be76167d82c447",
+      "bytes": 362
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/make_mingw.sh",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/make_mingw.sh",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "a3514071d54cb0137c690c299eec77d80ffe9775d094fa0d1382a7066a4353b0",
+      "bytes": 6098
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/mingw-toolchain-i686.cmake",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/mingw-toolchain-i686.cmake",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "f4e407e61fe818a12f88e74eac5b91a901361abc1cbfc1d20578aeef841c88f3",
+      "bytes": 461
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/mingw-toolchain-x86_64.cmake",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/mingw-toolchain-x86_64.cmake",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "687a0f7d6919a76305dbeb70c5216835ff562c2f8ddc8ff93bb5b93e661e8597",
+      "bytes": 466
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/opencv_ffmpeg.rc",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/opencv_ffmpeg.rc",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "d4933f4dfd4c2a7f5ed69a1b2f536f7f4c67cb83fbccef51bee946c54b3c5f91",
+      "bytes": 1087
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/openh264_wrapper/wels/codec_api.h",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/openh264_wrapper/wels/codec_api.h",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "42696058aa82211438fda15f5f9c2402ff2153e43716ea67819c1f29a6bedec1",
+      "bytes": 6776
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/openh264_wrapper/wels/openh264_wrapper.c",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/openh264_wrapper/wels/openh264_wrapper.c",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "af0c1b0d4fbec2b2c582eb31f4fcda9339d91d24b09cf4141198833c0ad1330d",
+      "bytes": 409
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/license.txt",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/license.txt",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "1f9d4168b4a9a2bdd1851023735a41d0ab09ffa5fcc1a721a99ebc1d7d35a9c5",
+      "bytes": 27393
+    },
+    {
+      "file": "opencv-ffmpeg-build-ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/readme.txt",
+      "url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/readme.txt",
+      "component": "OpenCV FFmpeg build scripts",
+      "version": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+      "evidence": "Exact binary-source commit pinned by OpenCV 4.12.0 ffmpeg.cmake. All scripts retained without execution.",
+      "license": "Upstream license.txt plus per-file notices",
+      "sha256": "26e4734e7ac1e72adac7a06a747ac9a997ee3714bc2ed8b745ff27dee35a2ad9",
+      "bytes": 2467
+    },
+    {
+      "file": "openh264-1.8.0.tar.gz",
+      "url": "https://codeload.github.com/cisco/openh264/tar.gz/refs/tags/v1.8.0",
+      "component": "OpenH264 headers",
+      "version": "1.8.0",
+      "evidence": "opencv_3rdparty ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e/ffmpeg/download_src.sh selects v1.8.0; make_mingw.sh builds dynamic loader wrapper using public headers, not codec binary.",
+      "license": "BSD-2-Clause; retain LICENSE and upstream patent notices",
+      "sha256": "08670017fd0bb36594f14197f60bebea27b895511251c7c64df6cd33fc667d34",
+      "bytes": 38695675,
+      "license_files": [
+        "openh264-1.8.0/LICENSE"
+      ]
+    },
+    {
+      "file": "shapely-2.1.2-source.tar.gz",
+      "url": "https://codeload.github.com/shapely/shapely/tar.gz/refs/tags/2.1.2",
+      "component": "Shapely build source",
+      "version": "2.1.2",
+      "evidence": "Same version as included wheel; includes CI wheel build scripts and GEOS build settings.",
+      "license": "BSD-3-Clause; GEOS remains separately licensed LGPL-2.1",
+      "sha256": "adbd4060635098d5109e04668edcc015117a133c39da2899cc3ce9b665b76439",
+      "bytes": 371664,
+      "license_files": [
+        "shapely-2.1.2/LICENSE.txt",
+        "shapely-2.1.2/ci/wheelbuilder/LICENSE_GEOS",
+        "shapely-2.1.2/ci/wheelbuilder/LICENSE_win32"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "binary_evidence": {
+    "opencv_wheel": "opencv_python_headless-4.12.0.88-cp37-abi3-win_amd64.whl",
+    "ffmpeg_dll": "cv2/opencv_videoio_ffmpeg4120_64.dll",
+    "ffmpeg_dll_md5": "e5c6936240201064b15bcecf1816e8f4",
+    "ffmpeg_dll_sha256": "a0f01e4ee5e97b4a513cd70f01fafadc0dd187ba5d1293cb7fc6b77e7d17c631",
+    "opencv_3rdparty_commit": "ea9240e39bc0d6a69d2b1f0ba4513bdc7612a41e",
+    "opencv_wrapper_commit": "e9f1da7e8e977a65b8bf8fe7ea8b92eef9171f19",
+    "geos_dll_version": "3.13.1-CAPI-1.19.2"
+  },
+  "note": "Official sources retained without execution. Build recipes identify the matching source versions; byte-for-byte rebuild has not been performed.",
+  "source_delivery_notes": [
+    "Retain complete upstream archives and notices; MIT applies only to the independent project code, not these third-party sources.",
+    "Distribute this directory alongside the dependency wheel bundle from the same release location.",
+    "FFmpeg source tag n4.4.6 and linked-code source versions are pinned by the retained exact OpenCV build scripts; no local patch set or rebuilt binary was substituted.",
+    "Shapely Windows wheel GEOS source/build settings are retained in the matching Shapely source archive.",
+    "Downloaded sources were inspected as archive data and were not executed. The binaries were not rebuilt for bit-identical reproducibility."
+  ]
+}

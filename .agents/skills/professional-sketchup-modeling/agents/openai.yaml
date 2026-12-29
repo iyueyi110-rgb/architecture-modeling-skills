@@ -1,0 +1,13 @@
+interface:
+  display_name: "SketchUp 建筑与场地建模"
+  short_description: "从 CAD、照片或文字建立可编辑建筑和场地模型，按实际几何逐项复核"
+  default_prompt: "使用 $professional-sketchup-modeling 读取参考资料，梳理尺度、主形和验收依据，按本次要求建模或复核。"
+policy:
+  allow_implicit_invocation: true
+
+# The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at https://opensource.org/license/cpal-1-0 or in the accompanying LICENSE. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
+# Software distributed under the License is distributed on an “AS IS” basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License for the specific language governing rights and limitations under the License.
+# The Original Code is ADAI SketchUp Open Base.
+# The Initial Developer is the ADAI SketchUp Open Base project (ADAI contributors).
+# Portions created by ADAI contributors are Copyright 2026 ADAI contributors. All Rights Reserved.
+# This adaptation is derived from the Original Code. See NOTICE for attribution and changes.

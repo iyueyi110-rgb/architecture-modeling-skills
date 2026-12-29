@@ -1,0 +1,6 @@
+interface:
+  display_name: "SketchUp 局部检查与修正"
+  short_description: "定位已有模型的节点缺陷，按指定范围修正并检查邻件与保留项"
+  default_prompt: "使用 $sketchup-model-refine 检查我标出的节点，先说明问题根因、影响范围和建议改法，保持模型不变。"
+policy:
+  allow_implicit_invocation: true

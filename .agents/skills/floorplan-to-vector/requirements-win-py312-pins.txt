@@ -1,0 +1,31 @@
+# Tested runtime closure for Windows x64 / CPython 3.12.
+# This is a build input. requirements-win-py312.lock adds wheel SHA256 hashes.
+numpy==2.2.6
+pillow==11.2.1
+opencv-python-headless==4.12.0.88
+scikit-image==0.25.2
+shapely==2.1.2
+ezdxf==1.4.4
+reportlab==4.5.1
+requests==2.32.3
+scipy==1.15.3
+imageio==2.37.0
+networkx==3.3
+tifffile==2026.9.20
+lazy-loader==0.6
+packaging==24.2
+pyparsing==3.2.3
+typing_extensions==4.14.0
+fonttools==4.58.1
+charset-normalizer==3.4.2
+idna==3.10
+urllib3==2.4.0
+certifi==2025.4.26
+# Validation dependencies are also bundled for offline regression testing.
+pytest==8.4.2
+pypdf==6.16.2
+pygments==2.19.2
+pluggy==1.6.0
+iniconfig==2.1.0
+colorama==0.4.6
+

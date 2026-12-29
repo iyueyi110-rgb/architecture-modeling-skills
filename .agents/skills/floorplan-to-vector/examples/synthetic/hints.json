@@ -1,0 +1,116 @@
+{
+  "image_size_px": [
+    800,
+    600
+  ],
+  "doors": [
+    {
+      "opening_id": "entry",
+      "door_type": "single",
+      "hinge_px": [
+        190,
+        520
+      ],
+      "closed_tip_px": [
+        250,
+        520
+      ],
+      "leaf_tip_px": [
+        190,
+        460
+      ],
+      "confidence": 1.0,
+      "evidence": "Generated source contains this leaf and quarter-circle arc."
+    },
+    {
+      "opening_id": "interior",
+      "door_type": "single",
+      "hinge_px": [
+        400,
+        280
+      ],
+      "closed_tip_px": [
+        400,
+        340
+      ],
+      "leaf_tip_px": [
+        460,
+        280
+      ],
+      "confidence": 1.0,
+      "evidence": "Generated source contains this leaf and quarter-circle arc."
+    }
+  ],
+  "furniture": [
+    {
+      "id": "table",
+      "label": "Table",
+      "polylines_px": [
+        [
+          [
+            500,
+            380
+          ],
+          [
+            620,
+            380
+          ],
+          [
+            620,
+            440
+          ],
+          [
+            500,
+            440
+          ],
+          [
+            500,
+            380
+          ]
+        ]
+      ],
+      "confidence": 1.0,
+      "evidence": "Original table rectangle drawn by this generator."
+    },
+    {
+      "id": "sofa",
+      "label": "Sofa",
+      "polylines_px": [
+        [
+          [
+            140,
+            180
+          ],
+          [
+            280,
+            180
+          ],
+          [
+            280,
+            220
+          ],
+          [
+            140,
+            220
+          ],
+          [
+            140,
+            180
+          ]
+        ],
+        [
+          [
+            150,
+            210
+          ],
+          [
+            270,
+            210
+          ]
+        ]
+      ],
+      "confidence": 1.0,
+      "evidence": "Original simplified sofa lines drawn by this generator."
+    }
+  ]
+}
