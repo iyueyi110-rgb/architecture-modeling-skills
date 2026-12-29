@@ -2,7 +2,7 @@
 
 用 **4 个 Codex 技能**处理建筑图纸和模型。你可以按总平面图建立 SketchUp 场地模型，查清桥头护栏为什么内凹，按指定布局打印 DWG，或把核对过的平面图数据转成可编辑的二维线稿。
 
-[选技能](#先选交付物) · [安装](#安装) · [跑通两室平面样例](#跑通两室平面样例) · [SketchUp](#sketchup) · [AutoCAD](#autocad) · [六个专题](#按建筑问题查方法) · [故障排查](#故障排查) · [验证范围](#验证范围) · [来源与许可](#来源与许可)
+[选技能](#先选交付物) · [安装](#安装) · [跑通两室平面样例](#跑通两室平面样例) · [SketchUp](#sketchup) · [MCP 自动启动](#随-sketchup-自动启动-mcp) · [AutoCAD](#autocad) · [六个专题](#按建筑问题查方法) · [故障排查](#故障排查) · [验证范围](#验证范围) · [来源与许可](#来源与许可)
 
 ## 先选交付物
 
@@ -81,12 +81,14 @@ $floorplan-to-vector 请把这张扫描平面图重建成分层 DXF 和 SVG。
 
 **[建筑建模 Skill 由 ADAI 老王提供](https://gitee.com/laowang2026/adai-sketchup-skill-mcp)**。本库在此基础上整理建筑专题和局部检查流程，运行方式适配 [zinin/sketchup-mcp2](https://github.com/zinin/sketchup-mcp2)。
 
+已经能手动连接，想省去每次点击 `Start Server` 的步骤？直接看[随 SketchUp 自动启动 MCP](#随-sketchup-自动启动-mcp)。
+
 ### 连接模型
 
 **扩展与 Python 端要配套。** 以下按 [上游 0.5.0 发布说明](https://github.com/zinin/sketchup-mcp2/releases/tag/v0.5.0) 配置，两端均用 0.5.0，不能和 0.4.x 混用。已有可用环境时先核对版本，避免只升级一端。本库已在 Windows 上用 SketchUp 2026 和 Codex CLI [实测双端 0.5.0](#sketchup-mcp-050-实机验证)。
 
 1. 下载上述发布页中的 0.5.0 `.rbz`，用 SketchUp 扩展程序管理器安装并重启。若从旧版升级，先卸载旧扩展并重启，再安装新版。
-2. 打开测试模型，选择扩展程序菜单中的 `MCP Server → Start Server`。进入 `MCP Server → Settings`，使用其中的 MCP token 在本机设置用户环境变量 `SKETCHUP_MCP_TOKEN`。不要把实际值写入仓库、对话或截图。保留本机连接，仅允许可信客户端连接。Ruby 代码可以访问本机文件，只运行核对过的代码。
+2. 打开测试模型。若服务尚未运行，选择扩展程序菜单中的 `MCP Server → Start Server`。进入 `MCP Server → Settings`，使用其中的 MCP token 在本机设置用户环境变量 `SKETCHUP_MCP_TOKEN`。不要把实际值写入仓库、对话或截图。保留本机连接，仅允许可信客户端连接。Ruby 代码可以访问本机文件，只运行核对过的代码。
 3. 安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，确认 `uvx --version` 可用。若尚未配置 SketchUp 服务，在自己的 `~/.codex/config.toml` 加入以下段落。已有同名服务时核对现有设置，避免重复注册。详见 [uvx 指定工具版本](https://docs.astral.sh/uv/guides/tools/) 和 [Codex MCP 配置](https://developers.openai.com/codex/mcp/)。
 
 ```toml
@@ -106,6 +108,24 @@ $sketchup-model-refine 只读检查当前 SketchUp 文档。
 ```
 
 确认 `compatible` 为 `true`、`error` 为空，且文件名、所选组件和尺寸与现场一致，再开始修改。若连接不可用，可以继续讨论图纸与方案，待连接恢复后再实测和保存。
+
+### 随 SketchUp 自动启动 MCP
+
+**[下载 SketchUp MCP Auto Start 1.0.0（.rbz）](https://github.com/iyueyi110-rgb/architecture-modeling-skills/releases/download/sketchup-mcp-autostart-v1.0.0/sketchup-mcp-autostart-1.0.0.rbz)** · [发布说明与校验值](https://github.com/iyueyi110-rgb/architecture-modeling-skills/releases/tag/sketchup-mcp-autostart-v1.0.0) · [查看源码](extensions/sketchup-mcp-autostart/)
+
+这是一个可选的 SketchUp 辅助扩展。它在 SketchUp 加载完扩展后，替你执行一次主扩展的 `Start Server`。请先按[连接模型](#连接模型)安装并启用 **MCP Server for SketchUp**，配好 Python 端与认证，确认能手动连接。自动启动包不包含主扩展、客户端、凭据或本机认证启动器。
+
+1. **安装**　下载上面的 `.rbz`，保留原文件，无需解压。打开 SketchUp 的[扩展程序管理器](https://help.sketchup.com/en/extension-warehouse/installing-trial-extension)，点击“安装扩展程序”，选中 `sketchup-mcp-autostart-1.0.0.rbz`。确认主扩展和 `SketchUp MCP Auto Start` 均已启用。
+2. **重启**　保存手头的工作，完全退出 SketchUp 再打开一份测试模型。这次不要点 `Start Server`。自启动仅适用于主扩展已设为 `127.0.0.1:9876` 且端口空闲的情况。
+3. **验证**　选中一个已知尺寸的组件，发送上面的[只读检查请求](#连接模型)。核对两端版本、当前文件、选中对象和尺寸。若同时打开多个 SketchUp 实例，先确认连接的是哪份模型。
+
+该辅助扩展**未签名**。若当前[加载策略](https://help.sketchup.com/en/extensions-loading-policy)只允许已签名扩展，保留原策略并手动启动 MCP。仓库 ZIP 中提供 Ruby 源码，安装包请从上方链接单独下载。
+
+| 你想做什么 | 操作 |
+| --- | --- |
+| 暂时停止 | 选择 `MCP Server → Stop Server`。本次会话切换模型也不会自动重启 |
+| 当前会话重新连接 | 选择 `MCP Server → Start Server`，再检查当前文档 |
+| 以后改回手动启动 | 在扩展程序管理器中停用 `SketchUp MCP Auto Start`。如需立即停止当前服务，再执行 `Stop Server` |
 
 ### 新建场地或建筑
 
@@ -197,6 +217,7 @@ $cad-edit 核对这份 DWG 的单位、外部参照与布局，打印“01 总�
 | 现象 | 先检查 |
 | --- | --- |
 | Codex 找不到入口 | 确认解压后保留了隐藏目录 `.agents`，并在包含该目录的项目内启动 Codex |
+| 重启后 MCP 未自动启动 | 检查两个扩展是否已加载、主扩展地址是否为 `127.0.0.1:9876`，以及其他实例是否已占用端口。自启动每个进程只尝试一次，排除冲突后可手动 `Start Server`。详见[安装与停用](#随-sketchup-自动启动-mcp) |
 | SketchUp 读不到当前选择 | 检查扩展是否启动、两端版本是否兼容。更新环境变量后重启终端和 Codex，再执行[只读连接检查](#连接模型) |
 | CAD 能找到控制台，但辅助库未加载 | 用 `info` 的 `-v` 输出查 `HL-LIB LOADED`。核对编码和 `cad-edit/lisp/lib.lsp` 来源，按本机要求检查 [TRUSTEDPATHS](https://help.autodesk.com/view/ACD/2025/ENU/?guid=GUID-2FB4611D-F141-48D5-9B6E-460EB59351AF)。只信任经审核、有写入保护的专用目录，避免信任整个仓库或关闭 `SECURELOAD`。加载未确认前停止写入 |
 | CAD 输出缺图框或打印失败 | 查外参保存路径、栅格图像和字体。用 `--xref` 指定相对路径，跨盘可用 `--xref-map` 做[外参映射](.agents/skills/cad-edit/reference/commands.md#外参映射)。只有确认外参为有意卸载且本次允许省略时，才在 `ctb` 和 `plot` 中分别用 `--confirmed-unloaded` 逐个指定完整外参块名 |
@@ -222,10 +243,15 @@ $cad-edit 核对这份 DWG 的单位、外部参照与布局，打印“01 总�
 
 上方的 [`uvx` 配置](#连接模型)已在独立环境中验证。正式安装复测使用本机启动器为 MCP 进程提供认证，启动器不随仓库分发。该轮发现 20 个工具，实际使用其中 10 个，成功调用 41 次。测试通过接口直接调用工具，未评估自然语言自动选工具的准确性。首次安装后仍需在自己的测试模型中核对文件、选择与尺寸。
 
+### 自启动扩展验证
+
+在 Windows、SketchUp 2026（26.1.185）和双端 MCP 0.5.0 下，使用 Auto Start 1.0.0 连续两次冷启动，Codex 均直接连到对应的测试模型。执行 `Stop Server` 后切换模型，服务保持停止。退出 SketchUp 后端口释放。安装包中的两个 Ruby 文件与实测文件逐字节一致。其他平台和版本尚未验证。
+
 ## 来源与许可
 
-各部分保留自己的许可与署名。仓库只提供工作流、源码和合成样例，不含个人建模对话、项目图纸、私有素材包或预编译 DLL。
+各部分保留自己的许可与署名。仓库提供工作流、源码和合成样例，另在 GitHub Releases 提供自启动扩展安装包。不含个人建模对话、项目图纸、私有素材包或预编译 DLL。
 
+- [SketchUp MCP Auto Start](extensions/sketchup-mcp-autostart/) 是本仓库独立提供的辅助扩展，调用 [zinin 主扩展](https://github.com/zinin/sketchup-mcp2) 的启动接口。上游接口或扩展名称变化后需重新核验。
 - SketchUp 建模部分基于 ADAI SketchUp Open Base。**建筑建模 Skill 由 ADAI 老王提供**。保留 [CPAL-1.0](.agents/skills/professional-sketchup-modeling/LICENSE)、[署名与改动记录](.agents/skills/professional-sketchup-modeling/NOTICE) 和 [上游项目](https://gitee.com/laowang2026/adai-sketchup-skill-mcp)。
 - AutoCAD 工具保留 [xy425yi 的 MIT 许可](.agents/skills/cad-edit/LICENSE)。二维重建工具与合成样例保留 [YImingZHANG615 的 MIT 许可](.agents/skills/floorplan-to-vector/LICENSE) 与 [第三方声明](.agents/skills/floorplan-to-vector/THIRD_PARTY_NOTICES.md)。
 - 可选的室内整案流程保留 [Rumeasiyan 的 MIT 许可](.agents/skills/professional-sketchup-modeling/references/optional/interior-design/LICENSE)。外部插件和素材按其各自来源使用。
