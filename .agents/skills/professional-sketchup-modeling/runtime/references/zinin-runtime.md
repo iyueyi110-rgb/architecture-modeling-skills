@@ -1,7 +1,8 @@
 # zinin SketchUp 共用运行约定
 
-适配基线：zinin/sketchup-mcp2 0.4.0。先看实时工具定义，工具名示例省略客户端前缀；
-工具前缀以本次客户端实际提供的名称为准。共享技能中不写机器专用安装路径。
+本库的本机接口测试使用 zinin/sketchup-mcp2 0.4.0。按 [0.5.0 发布说明](https://github.com/zinin/sketchup-mcp2/releases/tag/v0.5.0) 配置时，扩展与 Python 端均使用 0.5.0，避免和 0.4.x 混用。让启动 Codex 的进程通过本机环境变量提供 `SKETCHUP_MCP_TOKEN`，不要显示或记录实际值。更新环境变量后重启终端和 Codex。
+
+先看实时工具定义，工具名示例省略客户端前缀。共享技能中不写机器专用安装路径。
 
 ## 连接和作用域
 

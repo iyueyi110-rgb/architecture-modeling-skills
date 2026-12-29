@@ -13,7 +13,7 @@ description: "用 SketchUp 从 CAD、照片、参考模型或文字建立建筑�
 
 - 用户说「先理解」「先检查」「给方案」时，读资料或查实际模型，说明发现和下一步，不改几何、不保存或另存模型。仅生成概念效果图时不启动建模；只需模型截图时查 [视图检查](references/model-review.md)，保留原模型。由看图转为改模，需要本次明确的模型修改要求。
 - 整体建模、系统调整或全模核验留在这里。限定在现有节点的检查与修改用 [局部修模](../sketchup-model-refine/SKILL.md)。直接改 DWG 用 [CAD 编辑](../cad-edit/SKILL.md)，扫描图交付二维线稿用 [平面图矢量重建](../floorplan-to-vector/SKILL.md)。同一底图可以有不同交付物。
-- 确定目标版本、可修改范围、保持不变的对象及验法。项目明确的数值直接执行。图纸值、模型实测、用户指定和暂定值分开记录。避免把上个项目的数值、排板方式或地形处理套入当前项目。
+- 确定目标版本、保护项和验法。区分批注示例、[检查范围与修改范围](references/model-review.md#检查范围与修改范围)。项目明确的数值直接执行。图纸值、模型实测、用户指定和暂定值分开记录。避免把上个项目的数值、排板方式或地形处理套入当前项目。
 
 ## 建模与交付
 
@@ -27,12 +27,12 @@ description: "用 SketchUp 从 CAD、照片、参考模型或文字建立建筑�
 
 | 本次难点 | 参考 |
 | --- | --- |
-| 对图、校尺、底图导入、原生标注 | [识图与尺度](references/plans-and-scale.md) |
-| 体量、歇山、檐沟、门窗、包柱与表皮 | [建筑形体与构造](references/building-details.md) |
-| 路网叠合、桥头、台地、基座、护栏和导线 | [场地与市政](references/site-and-roads.md) |
-| 栈道、石笼、梁柱承托、转角与收口 | [景观与节点](references/landscape-joints.md) |
-| 组件、原生面、材质与可推拉几何 | [SketchUp 建模规范](references/sketchup-modeling.md) |
-| 破面、净距、碰撞、轻量化与读回复核 | [模型质量验收](references/model-review.md) |
+| 多份底图的采用依据、校尺、导入与原生标注 | [识图与尺度](references/plans-and-scale.md) |
+| 立面比选、模数与坡比、屋脊檐沟、门窗和收边 | [建筑形体与构造](references/building-details.md) |
+| 立交、闭环遮挡、地形分区、滨水设施、护栏和导线 | [场地与市政](references/site-and-roads.md) |
+| 弧形栈道排板、石笼、梁柱承托、转角与收口 | [景观与节点](references/landscape-joints.md) |
+| 原尺寸替换总成、组件、原生面、材质与推拉 | [SketchUp 建模规范](references/sketchup-modeling.md) |
+| 同类排查、先修破面再减面、净距、碰撞与读回 | [模型质量验收](references/model-review.md) |
 
 需要续作时查 [项目记录](runtime/references/project-records.md)。仅遇到对应任务才查 [卫浴布局](references/optional/bathroom-planning.md)、[外部模型来源](references/optional/sketchfab-search.md) 或 [室内整案](references/optional/interior-design/workflow.md)。
 
@@ -40,7 +40,7 @@ description: "用 SketchUp 从 CAD、照片、参考模型或文字建立建筑�
 
 建模与局修可共用主技能下本地的 `references/candidates.md`。未配置时在答复中说明建议即可，不自动建档。复盘时对照用户纠正和实测证据，同类建议补充原条。只在授权范围内记录脱敏方法、适用条件和验法，项目参数留在项目内。仅盘点、只读评审或用户只要求修复技能时，不自动新增或转正经验。
 
-有新增或实质补充的提案时，在本轮交付末尾只列这些编号、方法和拟归入的位置，请用户采纳或否决。无变化不重复提醒。已明确暂缓或未答复的继续待审。用户明确采纳后写入相应专题或偏好并移出候选，明确否决才从清单移除。只保留一份清单。
+有新增或实质补充的提案时，在本轮交付末尾只列这些编号、方法和拟归入的位置，请用户采纳或否决。无变化不重复提醒。已明确暂缓或未答复的继续待审。用户明确采纳后写入相应专题或偏好并移出候选。明确否决的条目直接移出，不写入规则。只保留一份清单。
 
 <!--
 The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at https://opensource.org/license/cpal-1-0 or in the accompanying LICENSE. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
